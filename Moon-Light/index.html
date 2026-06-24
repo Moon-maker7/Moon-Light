@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moon Light Event Maker</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f8f8f8;
+    color:#333;
+}
+
+header{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+    url("https://images.unsplash.com/photo-1519225421980-715cb0215aed");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:60px;
+}
+
+.hero p{
+    margin:15px 0;
+    font-size:20px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:gold;
+    color:black;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+section{
+    padding:70px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    color:#c89b00;
+    font-size:36px;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.service-card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.service-card:hover{
+    transform:translateY(-5px);
+}
+
+.service-card i{
+    font-size:40px;
+    color:#c89b00;
+    margin-bottom:10px;
+}
+
+.booking-form{
+    display:none;
+    margin-top:15px;
+}
+
+.service-card.active .booking-form{
+    display:block;
+}
+
+.booking-form input{
+    width:100%;
+    padding:10px;
+    margin:5px 0;
+}
+
+.booking-form button{
+    width:100%;
+    padding:12px;
+    border:none;
+    background:#c89b00;
+    color:white;
+    cursor:pointer;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+.gallery img{
+    width:100%;
+    border-radius:10px;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.social-icons a{
+    color:white;
+    margin:0 10px;
+    font-size:28px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<div class="hero">
+<h1>Moon Light Event Maker</h1>
+<p>Wedding • Birthday • Stage • Theme Decoration • Sound & Lighting</p>
+<a href="#services" class="btn">Our Services</a>
+</div>
+</header>
+
+<section>
+<h2 class="section-title">About Us</h2>
+
+<p style="text-align:center;">
+Moon Light Event Maker provides complete event decoration and management
+services including weddings, birthdays, opening ceremonies, stage setups,
+sound systems, lighting, gifts, transport and valet services.
+</p>
+</section>
+
+<section id="services">
+<h2 class="section-title">Our Services</h2>
+
+<div class="services">
+
+<div class="service-card" onclick="toggleCard(this)">
+<i class="fa-solid fa-ring"></i>
+<h3>Wedding Decoration</h3>
+
+<div class="booking-form">
+<input class="name" placeholder="Your Name">
+<input class="mobile" placeholder="Mobile Number">
+<input class="email" placeholder="Email Address">
+<input class="location" placeholder="Event Location">
+<input class="date" type="date">
+<input class="time" type="time">
+
+<button onclick="bookService(event,'Wedding Decoration')">
+Book Now
+</button>
+</div>
+</div>
+
+<div class="service-card" onclick="toggleCard(this)">
+<i class="fa-solid fa-cake-candles"></i>
+<h3>Birthday Decoration</h3>
+
+<div class="booking-form">
+<input class="name" placeholder="Your Name">
+<input class="mobile" placeholder="Mobile Number">
+<input class="email" placeholder="Email Address">
+<input class="location" placeholder="Event Location">
+<input class="date" type="date">
+<input class="time" type="time">
+
+<button onclick="bookService(event,'Birthday Decoration')">
+Book Now
+</button>
+</div>
+</div>
+
+<div class="service-card" onclick="toggleCard(this)">
+<i class="fa-solid fa-store"></i>
+<h3>Opening Ceremony</h3>
+
+<div class="booking-form">
+<input class="name" placeholder="Your Name">
+<input class="mobile" placeholder="Mobile Number">
+<input class="email" placeholder="Email Address">
+<input class="location" placeholder="Event Location">
+<input class="date" type="date">
+<input class="time" type="time">
+
+<button onclick="bookService(event,'Opening Ceremony')">
+Book Now
+</button>
+</div>
+</div>
+
+<div class="service-card" onclick="toggleCard(this)">
+<i class="fa-solid fa-music"></i>
+<h3>Sound & Lighting</h3>
+
+<div class="booking-form">
+<input class="name" placeholder="Your Name">
+<input class="mobile" placeholder="Mobile Number">
+<input class="email" placeholder="Email Address">
+<input class="location" placeholder="Event Location">
+<input class="date" type="date">
+<input class="time" type="time">
+
+<button onclick="bookService(event,'Sound & Lighting')">
+Book Now
+</button>
+</div>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2 class="section-title">Gallery</h2>
+
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1511578314322-379afb476865">
+<img src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a">
+<img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed">
+</div>
+</section>
+
+<section>
+<h2 class="section-title">Contact Us</h2>
+
+<p style="text-align:center;">
+Phone: +92 301 9791708<br>
+Email: moon.lighteventmaker@gmail.com
+</p>
+</section>
+
+<footer>
+
+<h3>Moon Light Event Maker</h3>
+
+<div class="social-icons">
+
+<a href="https://wa.me/923019791708" target="_blank">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<a href="https://www.instagram.com/event_maker00/" target="_blank">
+<i class="fab fa-instagram"></i>
+</a>
+
+<a href="https://www.facebook.com/share/19ARe2kDdB/" target="_blank">
+<i class="fab fa-facebook"></i>
+</a>
+
+<a href="https://www.tiktok.com/@moon.light.event4?_r=1&_t=ZS-97Ty2dy2qrV" target="_blank">
+<i class="fab fa-tiktok"></i>
+</a>
+
+</div>
+
+<p style="margin-top:15px;">
+© 2026 Moon Light Event Maker
+</p>
+
+</footer>
+
+<script>
+
+function toggleCard(card){
+
+document.querySelectorAll('.service-card').forEach(item=>{
+if(item!==card){
+item.classList.remove('active');
+}
+});
+
+card.classList.toggle('active');
+}
+
+function bookService(event,service){
+
+event.stopPropagation();
+
+const form=event.target.parentElement;
+
+let name=form.querySelector('.name').value;
+let mobile=form.querySelector('.mobile').value;
+let email=form.querySelector('.email').value;
+let location=form.querySelector('.location').value;
+let date=form.querySelector('.date').value;
+let time=form.querySelector('.time').value;
+
+if(!name||!mobile||!email||!location||!date||!time){
+alert("Please fill all fields");
+return;
+}
+
+let message=
+`🌙 Moon Light Event Maker Booking
+
+Service: ${service}
+
+Name: ${name}
+
+Mobile: ${mobile}
+
+Email: ${email}
+
+Location: ${location}
+
+Date: ${date}
+
+Time: ${time}`;
+
+window.open(
+"https://wa.me/923019791708?text="+
+encodeURIComponent(message),
+"_blank"
+);
+
+}
+
+</script>
+
+</body>
+</html>
